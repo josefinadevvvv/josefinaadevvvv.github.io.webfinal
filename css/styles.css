@@ -1,0 +1,244 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f4ee;
+  color: #222;
+}
+
+/* HEADER */
+
+header {
+  background-color: #fff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  position: sticky; 
+  top: 0; 
+  z-index: 100; 
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #003366;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+h1 img {
+  width: 50px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #222;
+}
+
+nav a:hover {
+  color: #6a7181;
+}
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 80px;
+}
+
+.hero-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.portada-texto {
+  position: relative;
+  color: white;
+  max-width: 500px;
+  z-index: 2;
+}
+
+.portada-texto h2 {
+  font-size: 60px;
+  margin-bottom: 15px;
+  font-family: 'Playfair Display', serif;
+}
+
+.portada-texto p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.boton-menu {
+  background-color: #003366;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.boton-menu:hover {
+  background-color: #00264d;
+}
+
+/* NOSOTROS */
+
+.nosotros {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.nosotros h2 {
+  color: #003366;
+  font-family: 'Playfair Display', serif;
+}
+
+.nosotros p {
+  max-width: 600px;
+  margin: auto;
+}
+
+/* DESTACADOS */
+
+.menu {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.menu h2 {
+  text-align: center;
+  color: #003366;
+  font-family: 'Playfair Display', serif;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.cafe {
+  text-align: center;
+}
+
+.cafe img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.cafe p {
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.galeria {
+  padding: 60px 20px;
+  background-color: #f7f4ee;
+  text-align: center;
+}
+
+.galeria h2 {
+  color: #003366;
+  font-family: 'Playfair Display', serif;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.foto img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #003366;
+  color: white;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .hero {
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .portada-texto {
+    text-align: center;
+  }
+
+  .portada-texto h2 {
+    font-size: 32px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .galeria-grid {       
+    grid-template-columns: 1fr;
+  }
+
+}
